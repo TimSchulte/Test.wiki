@@ -63,11 +63,10 @@ Kosten | 79$
   
   
 **Review**  
-Balsamiq bietet grundlegende Komponenten zum Gestalten eines Mockups. 
-Die von Balsamiq zu Verfügung gestellten Objekte erwecken den Eindruck eines hand drawn Designs.
-Der Einstieg in Balsamiq gelingt schnell und einfach. Durch die Menüleiste im oberen Bereich des Fensters, in dem allen Komponenten zum Erstellen des Mockups zu finden sind, bekommt man rasch einen ersten Eindruck, was möglich ist. Hat man das Gefühl das viele Objekte gegeben sind, stößt man bei den Eigenschaften dieser, schnell an die Grenzen von Balsamiq. Nur die nötigsten Eigenschaften sind gegeben, spezifischere Gestaltungen der Objekte sind nicht möglich. 
+Balsamiq bietet grundlegende Komponenten zum Gestalten eines Mockups und erwecken den Eindruck eines hand drawn Designs. Eine andere Gestaltung ist dabei leider nicht möglich. 
+Der Einstieg in Balsamiq gelingt schnell und einfach. Durch die Menüleiste im oberen Bereich des Fensters, in dem allen Komponenten zum Erstellen des Mockups zu finden sind, bekommt man rasch einen ersten Eindruck, was möglich ist. Hat man das Gefühl das viele Objekte gegeben sind, stößt man bei den Eigenschaften dieser schnell an die Grenzen von Balsamiq. Nur die nötigsten Eigenschaften sind gegeben, spezifischere Gestaltungen der Objekte sind nicht möglich. 
 Möchte man Funktionen im Mockup unterbringen, muss man sich mit der Verlinkung einzelner Layouts zufrieden geben. Auch ist die Möglichkeit für ein responsive Design in Balsamiq nicht gegeben. 
-Quick´n´Dirty ist mit Balsamiq durchaus Möglich. Für das erstellen eines Mockups zum schnellen zeigen und ohne viel Schnick Schnack ist Balsamiq genau richtig. Man erkennt schnell was Möglich ist, aber auch wo die Grenzen von Balsamiq liegen.
+Abschließend gesehen ist Quick´n´Dirty mit Balsamiq durchaus Möglich. Für das erstellen eines Mockups zum schnellen zeigen und ohne viel Schnick Schnack ist Balsamiq genau richtig. Man erkennt schnell was Möglich ist, aber auch wo die Grenzen von Balsamiq liegen.
 
 **Testsetup**  
 
@@ -76,7 +75,7 @@ Quick´n´Dirty ist mit Balsamiq durchaus Möglich. Für das erstellen eines Moc
 Positiv  | Negativ
 ------------- | -------------
  Schneller Einstieg| Geringer Funktionsumfang
- Kann das, was es verspricht| Geringe Eigenschaften der Objekte
+ Kann das, was es verspricht| Wenige Eigenschaften der Objekte
  Viele Objekte|
  
 
