@@ -5,9 +5,36 @@ Alle aufgelisteten Tools wurden kurz durch ein Setup getestet, beschrieben und b
 In den einzelnen Tests wurde durch das vorher festgelegte Setup versucht, eine vergleichbare Basis für eine Bewertung zu schaffen. Es wurde in den Tests darauf geachtet, ob verschiedene Objekte mit unterschiedlichen Eigenschaften, sowie Funktionen für einen klickbaren Prototypen mit dem Tool umgesetzt werden können, um anhand der Umsetzung des Testsetups eine erste Bewertung erstellen zu können. 
 Innerhalb der Durchführung wurde deutlich, dass Tools wie Axure oder Justmind deutlich fortgeschrittener sind, als viele weitere Tools. Eine ausführliche Bewertung dieser fortgerschrittenen Tools würde eine deutlich intensivere Auseiandersetzung erfordern, welche in diesem Projekt nicht möglich ist. 
 
+
 ## Testsetup
 Das Testsetup beinhaltet eine Kalenderseite eines fiktiven Kalenders mit verschiedenen Eigenschaften.
 Dabei soll es möglich sein, ein neues Ereignis zu erstellen, welches einem beliebigen Tag des Monats zugewiesen wird. 
 Im besten Fall öffnet sich ein pop-up Fenster in dem das Ereignis eingetragen werden kann. Das Erstellen des Ereignis kann bestätigt oder abgebrochen werden. 
 
+
+## Tools
+Folgend werden 10 verschiedene Tools in einer Review beschrieben, in positiven und negativen Punkten bewertet und das erstellte Testsetup mit zwei bis drei Bildern gezeigt.
+
+
+### Axure
+***
+
+
+* www.axure.com
+* **Plattformen:** Windows / Mac
+* **Erscheinungsjahr:** 2002
+* **Entwickler:** Axure Software Solutions
+* **Kosten:** 289$ - 589$ (Für Studenten/Lehrende Kostenlos) 
+
+Axure bietet umfängliche Funktionen für einen einfachen, bis hin zu einem funktionalen Prototypen, der mit nahezu alle Funktionen des späteren Produkts ausgestattet werden kann. 
+Den Erwartungen an einen derartigen Prototypen, beginnt man den ersten Versuch und wird schnell auf den Boden der Tatsachen zurückgeholt. So umfänglich die Funktionsmöglichkeiten von Axure sind, so schwierig sind sie auch zu finden und einzusetzen. Quick´n´Dirty ist als Anfänger mit Axure nicht möglich. Um einen ersten Prototypen erstellen zu können, müssen die Funktionen mit Hilfe verschiedener Tutorials die Axure bietet erarbeitet und später angewandt werden. Für das einmalige und schnelle Erstellen eines einfachen Prototypen ohne vorherige Erfahrungen mit Axure, sollte demnach abgesehen werden. Benötigt man weiterführende Funktionen die mit dem Prototypen einhergehen sollen, kann sich jedoch die Einarbeitung in Axure lohnen. 
+Möchte man ein responsive Design in den Prototypen mit einfließen lassen, bietet Axure die Möglichkeit der adaptive View. Auf der Basis eines Smartphone oder Tablett können einzelne Designs kreiert werden, die in der Preview je nach Skalierung des Browsers erscheinen. 
+Alles in allem Bietet Axure alle Funktionen die Benötigt werden, ist für Einsteiger mit dem Wunsch eines einmaligen und schnellen Prototypen jedoch nicht geeignet. 
+Entscheidet man sich doch für Axure, kann sich einer Vorherige Einarbeitung und das aufmerksame gucken der Tutorials lohnen. 
+
+**Testsetup**
+
+**Positiv / Negativ**
++ Test
+- Test
 
