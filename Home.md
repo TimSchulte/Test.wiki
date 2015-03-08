@@ -26,20 +26,22 @@ Entwickler |Axure Software Solutions
 Kosten |289$ - 589$ (Für Studenten/Lehrende Kostenlos) 
 
 
-###Review 
+**Review**
 
 Axure bietet umfängliche Funktionen für einen einfachen, bis hin zu einem funktionalen Prototypen, der mit nahezu alle Funktionen des späteren Produkts ausgestattet werden kann. 
 Den Erwartungen an einen derartigen Prototypen, beginnt man den ersten Versuch und wird schnell auf den Boden der Tatsachen zurückgeholt. So umfänglich die Funktionsmöglichkeiten von Axure sind, so schwierig sind sie auch zu finden und einzusetzen. Quick´n´Dirty ist als Anfänger mit Axure nicht möglich. Um einen ersten Prototypen erstellen zu können, müssen die Funktionen mit Hilfe verschiedener Tutorials die Axure bietet erarbeitet und später angewandt werden. Für das einmalige und schnelle Erstellen eines einfachen Prototypen ohne vorherige Erfahrungen mit Axure, sollte demnach abgesehen werden. Benötigt man weiterführende Funktionen die mit dem Prototypen einhergehen sollen, kann sich jedoch die Einarbeitung in Axure lohnen. 
 Möchte man ein responsive Design in den Prototypen mit einfließen lassen, bietet Axure die Möglichkeit der adaptive View. Auf der Basis eines Smartphone oder Tablett können einzelne Designs kreiert werden, die in der Preview je nach Skalierung des Browsers erscheinen. 
 Alles in allem Bietet Axure alle Funktionen die Benötigt werden, ist für Einsteiger mit dem Wunsch eines einmaligen und schnellen Prototypen jedoch nicht geeignet. 
-Entscheidet man sich doch für Axure, kann sich einer Vorherige Einarbeitung und das aufmerksame gucken der Tutorials lohnen. 
+Entscheidet man sich doch für Axure, kann sich einer Vorherige Einarbeitung und das aufmerksame gucken der Tutorials lohnen.  
+
 
 **Testsetup**
 
+
 Positiv  | Negativ
 ------------- | -------------
- Multiuser| 
- Breite Auswahl an Kombinationsmöglichkeiten| 
+ Multiuser| Lange Einarbeitungszeit
+ Breite Auswahl an Kombinationsmöglichkeiten| Unübersichtlich
  Viele Funktionen|
  Viele Objekte |
  Onlinehilfen von Axure|
@@ -49,7 +51,8 @@ Positiv  | Negativ
 
 
 
-
+###
+***
 
 Website  | 
 :------------- | :-------------
@@ -57,6 +60,13 @@ Plattform  |
 Erscheinungsjahr  | 
 Entwickler |
 Kosten |
+  
+  
+**Review**  
+
+**Testsetup**  
+
+
 
 Positiv  | Negativ
 ------------- | -------------
