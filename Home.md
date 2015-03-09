@@ -231,18 +231,24 @@ Multiuser |
 
 
 
-###
+### ForeUI
 ***
 
-Website  | 
+Website  | www.foreui.com/overview/
 :------------- | :-------------
-Plattform  | 
-Erscheinungsjahr  | 
-Entwickler |
-Kosten |
+Plattform  | Windows, Mac
+Erscheinungsjahr  | < 2010
+Entwickler | EaSynth Solutions Inc. Ltd
+Kosten |150$ bis 5000$ (Angelehnt an Useranzahl)
+
   
   
 **Review**  
+Das Interessanteste an ForeUI ist mit der Möglichkeit gegeben, verschiedene Skins auszuwählen, dabei kann zwischen fünf verschiedenen Skins entschieden werden. Hat man sich für einen Skin entschiedene, wird dieser sofort umgesetzt und man kann direkt erkennen wie sich der Skin auf den Mockup auswirkt. Es werden u.a. die Skins „Hand Drawn“ oder „Mac OS X“ angeboten. 
+Neben dieser Funktionen, ist ForeUI gut zu handhaben und beinhaltet viele Features für ein genaues anordnen der Objekte. Man bekommt schnell einen Überblick was möglich ist und welche Eigenschaften den Objekten zugefügt werden können. 
+Mehr ist mit ForeUI nicht möglich. Mit den Objekten zu Verfügung gestellten Objekten wird nur ein kleiner Teil der möglichen Objekte angeboten und auch die Möglichkeit eine Verlinkung zu erstellen, ist nicht gegeben. 
+Die guten Ansätzen verlieren sich schnell wieder, wenn man versuchen möchte seinen Mockup mit ForeUI umzusetzen. Die wenigen Objekte und zum Teil unverständliche Zuweisung der Objekte in den Vordergrund oder Hintergrund wirken dazu bei. 
+
 
 **Testsetup**  
 
@@ -250,8 +256,92 @@ Kosten |
 
 Positiv  | Negativ
 ------------- | -------------
- | 
- | 
- |
- |
+Verstellbare Skins | Keine Funktionen
+ Übersichtlich| Wenig Objekte
 
+
+
+### UXPIN
+***
+
+Website  | 
+:------------- | :-------------
+  Plattform  | Online
+Erscheinungsjahr  | 2010
+Entwickler | UXPin
+Kosten |15$ bis 40$
+  
+  
+**Review**  
+Nachdem man sich angemeldet hat, wird man direkt auf die Oberfläche zum erstellen des Prototypen geführt. Der erste Eindruck ist durchweg Positiv. Ein schlankes Design lässt erkennen wozu UXPin fähig ist. Nach dem ersten Versucht, macht auch die Benutzung einen guten Eindruck. Die Eigenschaften der Objekte lassen sich durch ein pop-up Fenster schnell ändern, jedoch stehen nicht viele Eigenschaften zu Verfügung. Die geringe Anzahl an Eigenschaften wird durch eine überaus füllige Liste an Objekten wieder kompensiert. Die Objekte sind in 35 verschiedenen Kategorien sortiert, was sie unübersichtlich macht. 
+Ein weiterer Vorteil im Onlinetool UXPin liegt bei den gegebenen Funktionen. UXPin bietet verschiedene und viele Funktionen für einen klickbaren Prototypen. In der Preview kann dieser eindrucksvoll gezeigt werden. Ein kleiner Abstrich muss dabei jedoch hingenommen werden. Variablen können nicht angelegt und wiedergeben werden. Mit einer einfachen Show/Hide Funktion, lässt sich dies aber leicht umgehen. 
+Alles in allem bietet UXPin viele Objekte und Funktionen und ist als Onlinetool gut aufgestellt. Die Benutzung innerhalb der Erstellung des Testsetups war zu jeder Zeit gut und führte zu keinen Komplikationen. 
+
+
+
+**Testsetup**  
+
+
+
+Positiv  | Negativ
+------------- | -------------
+ Viele Objekte |  Nur mit Anmeldung nutzbar
+Viele Funktionen | 
+Multiuser |
+Responsice Design|
+
+
+### InvisionApp
+***
+
+Website  | www.invisionapp.com/
+:------------- | :-------------
+   Plattform  | Online
+Erscheinungsjahr  | Unbekannt
+Entwickler | Invision
+Kosten | Kostenlos
+  
+  
+**Review**  
+Ein ganz anderes Konzept verfolgt Invisionapp. Invisionapp bietet die Möglichkeit eigene angefertigte Designs in klickbare Prototypen umzuwandeln. Dabei scheint der klickbare Prototyp nur ein Nebeneffekt des gesamten Konzepts zu sein. Multiuser wird in Invisionapp groß geschrieben. Weitere Benutzer können eingeladen werden, welche am gesamten Prototyp mitarbeiten können. Dabei geht es vor allem darum, den Prototypen zu verbessern in dem man Markierungen setzt und diese Kommentiert, dem Ersteller unabhängige Kommentare schreibt oder sich durch Invisonapp zueinander verbinden lässt und einfach über den Prototypen redet.  
+Sollten Probleme nicht durch Kommentare oder Gespräche zu lösen sein, bietet Invisionapp die Möglichkeit in Echtzeit das „Whiteboard“ zu nutzen. Alle eingeladenen Benutzer können auf das Whiteboard zeichnen und so ihrem Problem Ausdruck verleihen. 
+Ab von allen gängigen getesteten Tools, bieten Invisonapp eine Plattform zum Kommunizieren. Der eigene Prototyp gerät etwas in den Hintergrund und kann auch nicht auf Invisonapp verändert werden. Hat man Bildbearbeitungsprogramme oder andere Tools zur Hand, bietet Invisonapp die notwendige  kostenlose Ergänzung zu einem klickbaren Prototypen.
+
+
+
+
+
+**Testsetup**  
+
+
+
+Positiv  | Negativ
+------------- | -------------
+ Multiuser |  Es kann nur mit Designs gearbeitet werden
+ Kommentare und History| 
+
+
+
+### 
+***
+
+Website  | 
+:------------- | :-------------
+  | 
+  | 
+  | 
+  |
+  
+  
+**Review**  
+
+
+
+**Testsetup**  
+
+
+
+Positiv  | Negativ
+------------- | -------------
+  |  
+ | 
